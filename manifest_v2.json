@@ -1,0 +1,77 @@
+{
+  "item": {
+    "id": "com.shatangju.redsand",
+    "restype": "quick_app",
+    "name": "赤砂机团",
+    "description": "游戏免费。首次游玩需从网盘下载同名安卓同步器，在手机上解锁一次，之后即可离线游玩。作者可能从同步器下载中获得网盘佣金，用于持续维护和更新游戏。\n\n赤砂机团是一款第一人称机甲拳击游戏。按住青色方向闪避，松手还击。等按键变金可以打出重拳，击破护甲后左右交替追击。赤砂杯连续挑战五台机体，场间可以焊补机身或升级拳套。另有七项训练、无尽挑战和回合制联赛。\n\n首次解锁\n1. 断开其他管理工具与设备的连接，让小米运动健康在后台保持连接。\n2. 打开腕上游戏和手机同步器，允许通信权限。若未弹出授权窗口，点「申请权限」。\n3. 在同步器中点「解锁游戏」，等腕上出现游戏菜单。",
+    "preview": [
+      "media/0.png",
+      "media/1.png",
+      "media/2.png",
+      "media/3.png",
+      "media/4.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/封面.png",
+    "author": [
+      {
+        "name": "17609",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.1.0",
+      "file_name": "downloads/赤砂机团-RedmiWatch5-eSIM-6-1.1.0.rpk",
+      "versionCode": 2
+    },
+    "xmrw5xring": {
+      "version": "1.1.0",
+      "file_name": "downloads/赤砂机团-RedmiWatch5-eSIM-6-1.1.0.rpk",
+      "versionCode": 2
+    },
+    "xmrw6": {
+      "version": "1.1.0",
+      "file_name": "downloads/赤砂机团-RedmiWatch5-eSIM-6-1.1.0.rpk",
+      "versionCode": 2
+    },
+    "xmb10": {
+      "version": "1.1.0",
+      "file_name": "downloads/赤砂机团-手环9-10-11-1.1.0.rpk",
+      "versionCode": 2
+    },
+    "xmb10nfc": {
+      "version": "1.1.0",
+      "file_name": "downloads/赤砂机团-手环9-10-11-1.1.0.rpk",
+      "versionCode": 2
+    },
+    "xmb10p": {
+      "version": "1.1.0",
+      "file_name": "downloads/赤砂机团-手环9Pro-10Pro-1.1.0.rpk",
+      "versionCode": 2
+    },
+    "xmb11": {
+      "version": "1.1.0",
+      "file_name": "downloads/赤砂机团-手环9-10-11-1.1.0.rpk",
+      "versionCode": 2
+    },
+    "xmb11nfc": {
+      "version": "1.1.0",
+      "file_name": "downloads/赤砂机团-手环9-10-11-1.1.0.rpk",
+      "versionCode": 2
+    },
+    "xmb9": {
+      "version": "1.1.0",
+      "file_name": "downloads/赤砂机团-手环9-10-11-1.1.0.rpk",
+      "versionCode": 2
+    },
+    "xmb9p": {
+      "version": "1.1.0",
+      "file_name": "downloads/赤砂机团-手环9Pro-10Pro-1.1.0.rpk",
+      "versionCode": 2
+    }
+  },
+  "ext": {}
+}
